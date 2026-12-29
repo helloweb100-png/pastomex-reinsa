@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pastomex Reinsa | Canchas de fútbol, pasto en rollo y paisajismo</title>
+<meta name="description" content="Canchas de fútbol profesionales, paisajismo, pasto en rollo, fertilizantes orgánicos y tierra de campo. 30 años de experiencia en Jalisco y cobertura nacional.">
+<meta name="theme-color" content="#06210F">
+<link rel="icon" href="assets/logo.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/logo.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="Pastomex Reinsa">
+<meta property="og:title" content="Pastomex Reinsa | Canchas de fútbol, pasto en rollo y paisajismo">
+<meta property="og:description" content="Paisajistas y constructores de canchas de fútbol profesionales. Producimos pasto en rollo, fertilizantes orgánicos y tierra de campo. 30 años de oficio.">
+<meta property="og:image" content="assets/img/cancha-amanecer.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Figtree:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/img/cancha-amanecer.jpg">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js');</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Pastomex Reinsa",
+  "description": "Paisajistas y constructores de canchas de fútbol profesionales. Producen pasto en rollo, fertilizantes orgánicos y tierra de campo. 30 años de experiencia y cobertura nacional.",
+  "telephone": "+523338089021",
+  "email": "pastomex@hotmail.com",
+  "logo": "assets/logo.png",
+  "image": "assets/img/cancha-amanecer.jpg",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Tlajomulco de Zúñiga",
+    "addressRegion": "Jalisco",
+    "addressCountry": "MX"
+  },
+  "areaServed": { "@type": "Country", "name": "MX" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "¿Atienden fuera de Jalisco?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. Estamos en Tlajomulco de Zúñiga, Jalisco, y tenemos cobertura a nivel nacional." } },
+    { "@type": "Question", "name": "¿Qué producen ustedes?", "acceptedAnswer": { "@type": "Answer", "text": "Pasto en rollo, fertilizantes orgánicos y tierra de campo, además de productos y servicios complementarios para tu proyecto." } },
+    { "@type": "Question", "name": "¿Construyen canchas de fútbol profesionales?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, es una de nuestras especialidades junto con el paisajismo." } },
+    { "@type": "Question", "name": "¿Cómo pido una cotización?", "acceptedAnswer": { "@type": "Answer", "text": "Escríbenos por WhatsApp, usa el medidor de esta página o llama al 333 80 89 021. Cuéntanos el tipo de espacio, medidas aproximadas y ubicación." } },
+    { "@type": "Question", "name": "¿En qué horario atienden?", "acceptedAnswer": { "@type": "Answer", "text": "De 9:00 a 18:00 h." } },
+    { "@type": "Question", "name": "¿Qué espacios atienden?", "acceptedAnswer": { "@type": "Answer", "text": "Residencias, corporativos, plazas, camellones, espacios abiertos, clubes deportivos y canchas de fútbol." } }
+  ]
+}
+</script>
+<script defer src="script.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js"></script>
+</head>
+<body>
+
+<!-- ============ CARGADOR ============ -->
+<div id="loader" role="status" aria-label="Cargando Pastomex Reinsa">
+  <div class="ld__strips" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="ld__core">
+    <div class="ld__seal">
+      <svg class="ld__ring" viewBox="0 0 140 140" aria-hidden="true"><circle cx="70" cy="70" r="62" pathLength="1"/></svg>
+      <img src="assets/logo.png" width="112" height="119" alt="Logotipo de Pastomex Reinsa">
+    </div>
+    <svg class="ld__field" viewBox="0 0 240 40" aria-hidden="true"><path d="M4 20H236" pathLength="1"/><circle cx="120" cy="20" r="14" pathLength="1"/></svg>
+    <p class="ld__txt"><span id="ldNum">000</span>% · Preparando el terreno</p>
+  </div>
+  <div class="ld__grass" id="ldGrass" aria-hidden="true"></div>
+</div>
+
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<div class="bar" id="bar" aria-hidden="true"></div>
+<div class="cursor-light" id="cursorLight" aria-hidden="true"></div>
+
+<!-- ============ HEADER ============ -->
+<header class="hdr" id="hdr">
+  <a class="brand" href="#inicio" aria-label="Pastomex Reinsa, ir al inicio">
+    <img src="assets/logo.png" width="46" height="49" alt="Logotipo de Pastomex Reinsa">
+    <span class="brand__t"><strong>PASTOMEX</strong><small>REINSA · 30 AÑOS</small></span>
+  </a>
+  <nav class="nav" aria-label="Navegación principal">
+    <a href="#servicios">Servicios</a>
+    <a href="#productos">Productos</a>
+    <a href="#proceso">Proceso</a>
+    <a href="#espacios">Espacios</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+  <a class="btn btn--gold btn--sm hdr__cta" href="#contacto" data-wa="Hola, vi su página y quiero platicar sobre mi proyecto de cancha o jardín.">Platiquemos</a>
+  <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <div class="menu__bg" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+  <nav class="menu__nav" aria-label="Menú móvil">
+    <a href="#servicios" style="--i:0">Servicios</a>
+    <a href="#productos" style="--i:1">Productos</a>
+    <a href="#proceso" style="--i:2">Proceso</a>
+    <a href="#espacios" style="--i:3">Espacios</a>
+    <a href="#contacto" style="--i:4">Contacto</a>
+    <a class="btn btn--gold menu__wa" href="#contacto" data-wa="Hola, vi su página y quiero platicar sobre mi proyecto." style="--i:5">Escríbenos por WhatsApp</a>
+  </nav>
+</div>
+
+<!-- Riel de progreso (escritorio) -->
+<aside class="rail" id="rail" aria-hidden="true">
+  <div class="rail__line"></div>
+  <ul class="rail__ticks"><li>0</li><li>25</li><li>50</li><li>75</li><li>100</li></ul>
+  <svg class="rail__ball" id="railBall" viewBox="0 0 24 24" width="24" height="24"><circle cx="12" cy="12" r="11" fill="#F4F7EE" stroke="#0F2A16" stroke-width="1"/><path d="M12 7l4 3-1.5 4.5h-5L8 10z" fill="#0F2A16"/><path d="M12 7V2M16 10l5-2M14.5 14.5l3 4.5M9.5 14.5l-3 4.5M8 10 3 8" stroke="#0F2A16" stroke-width="1.2" fill="none"/></svg>
+</aside>
+
+<main id="contenido">
+
+<!-- ============ HERO ============ -->
+<section class="hero dark grain" id="inicio" aria-labelledby="h1">
+  <div class="hero__bg"><img src="assets/img/cancha-amanecer.jpg" width="1344" height="756" alt="Cancha de fútbol de pasto natural al amanecer, con franjas de corte perfectas" fetchpriority="high"></div>
+  <div class="hero__shade" aria-hidden="true"></div>
+  <div class="hero__spots" aria-hidden="true"><i class="spot spot--l"></i><i class="spot spot--c"></i><i class="spot spot--r"></i></div>
+  <div class="hero__field" aria-hidden="true">
+    <div class="field">
+      <svg id="fieldSvg" viewBox="0 0 1050 680" preserveAspectRatio="xMidYMid meet" fill="none" stroke="currentColor" stroke-width="2">
+        <path class="ln" pathLength="1" vector-effect="non-scaling-stroke" d="M25 25H1025V655H25Z"/>
+        <path class="ln" pathLength="1" vector-effect="non-scaling-stroke" d="M525 25V655"/>
+        <circle class="ln" pathLength="1" vector-effect="non-scaling-stroke" cx="525" cy="340" r="91"/>
+        <path class="ln" pathLength="1" vector-effect="non-scaling-stroke" d="M25 138H190V542H25"/>
+        <path class="ln" pathLength="1" vector-effect="non-scaling-stroke" d="M1025 138H860V542H1025"/>
+        <path class="ln" pathLength="1" vector-effect="non-scaling-stroke" d="M25 232H90V448H25"/>
+        <path class="ln" pathLength="1" vector-effect="non-scaling-stroke" d="M1025 232H960V448H1025"/>
+        <path class="ln" pathLength="1" vector-effect="non-scaling-stroke" d="M190 270A91 91 0 0 1 190 410"/>
+        <path class="ln" pathLength="1" vector-effect="non-scaling-stroke" d="M860 270A91 91 0 0 0 860 410"/>
+        <circle class="ln" pathLength="1" vector-effect="non-scaling-stroke" cx="525" cy="340" r="3"/>
+        <circle class="ln" pathLength="1" vector-effect="non-scaling-stroke" cx="130" cy="340" r="3"/>
+        <circle class="ln" pathLength="1" vector-effect="non-scaling-stroke" cx="920" cy="340" r="3"/>
+      </svg>
+      <div class="field__stripes"></div>
+    </div>
+  </div>
+  <canvas class="hero__grass" id="pasto" aria-hidden="true"></canvas>
+  <canvas class="hero__polen" id="polen" aria-hidden="true"></canvas>
+
+  <div class="wrap hero__in">
+    <div class="hero__copy">
+      <p class="eyebrow hr-in" style="--d:.1s"><i class="live" aria-hidden="true"></i><b>EN VIVO</b> · Paisajismo · Canchas profesionales · Producción propia</p>
+      <h1 id="h1" class="hero__h1">El verde perfecto no se improvisa: <span class="grad">se produce.</span></h1>
+      <p class="rot hr-in" style="--d:.6s" aria-live="off"><span class="rot__pre">Hoy construimos</span>
+        <span class="rot__win"><span class="rot__list" id="rotList">
+          <b>canchas de fútbol profesionales</b><b>jardines residenciales</b><b>áreas verdes corporativas</b><b>camellones y plazas</b><b>pasto en rollo para todo México</b>
+        </span></span>
+      </p>
+      <p class="hero__sub hr-in" style="--d:.75s">Somos paisajistas y constructores de canchas de fútbol. Producimos pasto en rollo, fertilizantes orgánicos y tierra de campo. 30 años de experiencia, desde Tlajomulco de Zúñiga para todo México.</p>
+      <div class="hero__cta hr-in" style="--d:.9s">
+        <a class="btn btn--gold btn--lg shine" href="#contacto" data-wa="Hola, vi su página y quiero platicar sobre mi proyecto de cancha o jardín.">Quiero mi cancha o jardín <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="btn btn--ghost btn--lg" href="#proceso">Ver cómo trabajamos</a>
+      </div>
+    </div>
+    <div class="score hr-in" style="--d:1.05s" id="score" role="group" aria-label="Pastomex en cifras">
+      <div class="score__c"><span class="score__l">Años</span><span class="score__d" data-final="30">30</span></div>
+      <div class="score__c"><span class="score__l">Productos</span><span class="score__d" data-final="03">03</span></div>
+      <div class="score__c"><span class="score__l">Cobertura</span><span class="score__d score__d--t" data-final="MX">MX</span></div>
+    </div>
+  </div>
+  <a class="scrollcue" href="#nosotros" aria-label="Deslizar hacia abajo"><span>DESLIZA</span><i></i></a>
+</section>
+
+<!-- ============ MARQUESINA ============ -->
+<div class="marq" aria-hidden="true">
+  <div class="marq__row marq__row--a"><div class="marq__t">
+    <span>PASTO EN ROLLO</span><em>✦</em><span class="o">CANCHAS DE FÚTBOL</span><em>✦</em><span>FERTILIZANTES ORGÁNICOS</span><em>✦</em><span class="o">TIERRA DE CAMPO</span><em>✦</em><span>PAISAJISMO</span><em>✦</em>
+    <span>PASTO EN ROLLO</span><em>✦</em><span class="o">CANCHAS DE FÚTBOL</span><em>✦</em><span>FERTILIZANTES ORGÁNICOS</span><em>✦</em><span class="o">TIERRA DE CAMPO</span><em>✦</em><span>PAISAJISMO</span><em>✦</em>
+  </div></div>
+  <div class="marq__row marq__row--b"><div class="marq__t">
+    <span>URBANISMO</span><em>✦</em><span class="o">ESPACIOS ABIERTOS</span><em>✦</em><span>HIDRODEMOLICIÓN</span><em>✦</em><span class="o">COBERTURA NACIONAL</span><em>✦</em><span>30 AÑOS DE OFICIO</span><em>✦</em>
+    <span>URBANISMO</span><em>✦</em><span class="o">ESPACIOS ABIERTOS</span><em>✦</em><span>HIDRODEMOLICIÓN</span><em>✦</em><span class="o">COBERTURA NACIONAL</span><em>✦</em><span>30 AÑOS DE OFICIO</span><em>✦</em>
+  </div></div>
+</div>
+
+<!-- ============ NOSOTROS ============ -->
+<section class="sec sec--crema about" id="nosotros" aria-labelledby="h-nos">
+  <div class="about__big" id="big30" aria-hidden="true">30</div>
+  <div class="wrap">
+    <div class="about__grid">
+      <p class="label rv"><span>(01)</span> Quiénes somos</p>
+      <div class="about__txt">
+        <h2 id="h-nos" class="manifest" data-manifest>Hace <mark class="k">30 años</mark> empezamos a convertir terrenos en espacios verdes. Hoy somos paisajistas y constructores de canchas de fútbol profesionales, y producimos nosotros mismos el <mark class="k">pasto en rollo</mark>, los <mark class="k">fertilizantes orgánicos</mark> y la <mark class="k">tierra de campo</mark> que cada proyecto necesita. Con cobertura en todo México.</h2>
+      </div>
+    </div>
+    <ul class="stats">
+      <li class="stat rv" style="--d:0s"><span class="stat__n"><b data-count="30">30</b></span><h3>años de experiencia</h3><p>Tres décadas haciendo verde lo que antes era tierra.</p><i class="stat__line"></i></li>
+      <li class="stat rv" style="--d:.12s"><span class="stat__n"><b data-count="3">3</b></span><h3>productos de producción propia</h3><p>Pasto en rollo, fertilizante orgánico y tierra de campo.</p><i class="stat__line"></i></li>
+      <li class="stat rv" style="--d:.24s"><span class="stat__n stat__n--t">MX<i class="pulse-dot" aria-hidden="true"></i></span><h3>cobertura nacional</h3><p>Desde Tlajomulco de Zúñiga, Jalisco, llegamos a todo México.</p><i class="stat__line"></i></li>
+    </ul>
+    <p class="about__cta rv"><a class="btn btn--green btn--lg" href="#contacto" data-wa="Hola, quiero platicar mi proyecto con ustedes.">Quiero platicar mi proyecto <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+  </div>
+</section>
+
+<!-- ============ SERVICIOS EN PILA ============ -->
+<section class="sec sec--crema services" id="servicios" aria-labelledby="h-srv">
+  <div class="wrap">
+    <header class="sec__head">
+      <p class="label rv"><span>(02)</span> Lo que hacemos</p>
+      <h2 id="h-srv" class="rv">Todo lo que un espacio verde necesita, bajo un mismo techo.</h2>
+    </header>
+  </div>
+  <div class="stack" id="stack">
+    <article class="svc svc--bosque" style="--i:0">
+      <div class="svc__in">
+        <div class="svc__txt">
+          <span class="svc__n" aria-hidden="true">01</span>
+          <p class="svc__k">Canchas de fútbol profesionales</p>
+          <h3>De la tierra a la línea de gol.</h3>
+          <p>Construimos canchas de fútbol profesionales: terreno, pasto y acabado para que el balón corra como debe.</p>
+          <ul class="chips"><li>Fútbol</li><li>Obra completa</li></ul>
+          <a class="btn btn--gold" href="#contacto" data-wa="Hola, quiero cotizar la construcción de una cancha de fútbol.">Quiero mi cancha</a>
+        </div>
+        <div class="svc__media svc__media--big"><img src="assets/img/cancha-amanecer.jpg" width="1344" height="756" alt="Cancha de fútbol profesional con pasto natural en franjas" loading="lazy" decoding="async" style="object-position:60% 60%"></div>
+      </div>
+    </article>
+    <article class="svc svc--crema2" style="--i:1">
+      <div class="svc__in">
+        <div class="svc__txt">
+          <span class="svc__n" aria-hidden="true">02</span>
+          <p class="svc__k">Paisajismo y jardines</p>
+          <h3>Jardines que se presumen.</h3>
+          <p>Diseñamos y construimos áreas verdes para residencias, corporativos, plazas y camellones.</p>
+          <ul class="chips"><li>Residencias</li><li>Corporativos</li><li>Plazas</li></ul>
+          <a class="btn btn--green" href="#contacto" data-wa="Hola, quiero cotizar el diseño y construcción de un jardín.">Quiero mi jardín</a>
+        </div>
+        <div class="svc__media"><img src="assets/img/residencia-jardin.jpg" width="525" height="350" alt="Residencia con jardín de pasto verde y un perro jugando" loading="lazy" decoding="async" style="object-position:72% 70%"></div>
+      </div>
+    </article>
+    <article class="svc svc--verde" style="--i:2">
+      <div class="svc__in">
+        <div class="svc__txt">
+          <span class="svc__n" aria-hidden="true">03</span>
+          <p class="svc__k">Pasto en rollo</p>
+          <h3>Verde instantáneo, producido por nosotros.</h3>
+          <p>Producimos pasto en rollo para que tu espacio pase de tierra a tapete verde sin esperas largas.</p>
+          <ul class="chips"><li>Producción propia</li><li>Todo México</li></ul>
+          <a class="btn btn--gold" href="#contacto" data-wa="Hola, quiero cotizar pasto en rollo.">Quiero mi pasto en rollo</a>
+        </div>
+        <div class="svc__media"><img src="assets/img/pasto-rollo.jpg" width="647" height="480" alt="Pasto en rollo con franjas de corte en un jardín" loading="lazy" decoding="async"></div>
+      </div>
+    </article>
+    <article class="svc svc--dorado" style="--i:3">
+      <div class="svc__in">
+        <div class="svc__txt">
+          <span class="svc__n" aria-hidden="true">04</span>
+          <p class="svc__k">Fertilizantes orgánicos</p>
+          <h3>Nutrición viva para tus áreas verdes.</h3>
+          <p>Fertilizantes orgánicos para mantener cancha o jardín fuertes y verdes.</p>
+          <ul class="chips"><li>Orgánico</li><li>Áreas verdes</li></ul>
+          <a class="btn btn--green" href="#contacto" data-wa="Hola, quiero información de su fertilizante orgánico para mi pasto.">Quiero fertilizar mi pasto</a>
+        </div>
+        <div class="svc__media svc__media--contain"><img class="floaty" src="assets/img/fertilizante-bolsa.jpg" width="640" height="690" alt="Empaque de fertilizante orgánico Restaurador Flap sobre pasto" loading="lazy" decoding="async"></div>
+      </div>
+    </article>
+    <article class="svc svc--noche" style="--i:4">
+      <div class="svc__in">
+        <div class="svc__txt">
+          <span class="svc__n" aria-hidden="true">05</span>
+          <p class="svc__k">Tierra de campo</p>
+          <h3>La base de todo buen verde.</h3>
+          <p>Tierra de campo para que tu proyecto arranque con raíz firme.</p>
+          <ul class="chips"><li>Producción propia</li></ul>
+          <a class="btn btn--gold" href="#contacto" data-wa="Hola, quiero cotizar tierra de campo para mi proyecto.">Quiero tierra para mi proyecto</a>
+        </div>
+        <div class="svc__media svc__media--pano"><img src="assets/img/tierra-manos.jpg" width="640" height="212" alt="Manos sosteniendo tierra de campo sobre una cancha" loading="lazy" decoding="async"></div>
+      </div>
+    </article>
+    <article class="svc svc--cian" style="--i:5">
+      <div class="svc__in">
+        <div class="svc__txt">
+          <span class="svc__n" aria-hidden="true">06</span>
+          <p class="svc__k">Urbanismo · Espacios abiertos · Hidrodemolición</p>
+          <h3>Más allá del pasto.</h3>
+          <p>Intervenimos espacios abiertos y urbanismo, y hacemos hidrodemolición cuando una obra necesita abrir paso con precisión.</p>
+          <ul class="chips"><li>Urbanismo</li><li>Espacios abiertos</li><li>Hidrodemolición</li></ul>
+          <a class="btn btn--gold" href="#contacto" data-wa="Hola, quiero platicar una obra de urbanismo, espacios abiertos o hidrodemolición.">Platiquemos mi obra</a>
+        </div>
+        <div class="svc__media"><img src="assets/img/corporativo-plaza.jpg" width="525" height="350" alt="Corporativo con plazas y áreas verdes" loading="lazy" decoding="async"></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<div class="cut cut--a" aria-hidden="true"></div>
+
+<!-- ============ LA CANCHA (imagen que se abre) ============ -->
+<section class="expand dark" id="cancha" aria-labelledby="h-exp">
+  <div class="expand__sticky">
+    <div class="expand__word" id="expWord" aria-hidden="true">TU CANCHA</div>
+    <p class="label label--light expand__label"><span>(03)</span> El terreno de juego</p>
+    <div class="expand__img" id="expImg">
+      <img src="assets/img/cancha-amanecer.jpg" width="1344" height="756" alt="Cancha de fútbol al amanecer lista para jugar" loading="lazy" decoding="async">
+      <div class="expand__tint" aria-hidden="true"></div>
+      <svg class="expand__lines" id="expLines" viewBox="0 0 1050 680" preserveAspectRatio="xMidYMid slice" fill="none" stroke="#F4F7EE" stroke-width="2" aria-hidden="true"></svg>
+    </div>
+    <div class="expand__copy" id="expCopy">
+      <h2 id="h-exp">Tu cancha, lista para el primer silbatazo.</h2>
+      <a class="btn btn--gold btn--lg expand__cta" id="expCta" href="#contacto" data-wa="Hola, estoy listo para empezar mi cancha de fútbol.">Estoy listo para empezar mi cancha</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRODUCTOS ============ -->
+<section class="sec sec--noche prods dark grain" id="productos" aria-labelledby="h-prod">
+  <div class="wrap">
+    <header class="sec__head sec__head--light">
+      <p class="label label--light rv"><span>(04)</span> Producción propia</p>
+      <h2 id="h-prod" class="rv">Tres productos propios. Un verde sin atajos.</h2>
+    </header>
+    <div class="pgrid">
+      <div class="pwrap rv" style="--d:0s">
+        <article class="pcard"><div class="pcard__in">
+          <div class="pcard__img"><img src="assets/img/pasto-rollo.jpg" width="647" height="480" alt="Pasto en rollo con franjas de corte" loading="lazy" decoding="async"></div>
+          <div class="pcard__b"><h3>Pasto en rollo</h3><p>Césped listo para pisar. Producido por nosotros para una instalación rápida.</p>
+          <a class="btn btn--gold" href="#contacto" data-wa="Hola, quiero cotizar pasto en rollo.">Quiero este pasto</a></div>
+          <i class="pcard__glow" aria-hidden="true"></i>
+        </div></article>
+      </div>
+      <div class="pwrap pwrap--mid rv" style="--d:.12s">
+        <article class="pcard"><div class="pcard__in">
+          <div class="pcard__img pcard__img--contain"><img src="assets/img/fertilizante-bolsa.jpg" width="640" height="690" alt="Fertilizante orgánico Restaurador Flap, fórmula 100 % natural" loading="lazy" decoding="async"></div>
+          <div class="pcard__b"><h3>Fertilizante orgánico <small>Restaurador Flap</small></h3><p>Fórmula 100 % natural para devolverle vida y color a tu pasto.</p>
+          <a class="btn btn--gold" href="#contacto" data-wa="Hola, quiero saber más del fertilizante orgánico Restaurador Flap.">Quiero saber más</a></div>
+          <i class="pcard__glow" aria-hidden="true"></i>
+        </div></article>
+      </div>
+      <div class="pwrap rv" style="--d:.24s">
+        <article class="pcard"><div class="pcard__in">
+          <div class="pcard__img"><img src="assets/img/tierra-manos.jpg" width="640" height="212" alt="Tierra de campo de producción propia sostenida en las manos" loading="lazy" decoding="async" style="object-position:45% 50%"></div>
+          <div class="pcard__b"><h3>Tierra de campo</h3><p>Base fértil para que tu proyecto arranque con raíz firme.</p>
+          <a class="btn btn--gold" href="#contacto" data-wa="Hola, quiero cotizar tierra de campo.">Quiero mi tierra</a></div>
+          <i class="pcard__glow" aria-hidden="true"></i>
+        </div></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESO ============ -->
+<section class="sec sec--bosque proc dark grain" id="proceso" aria-labelledby="h-proc">
+  <div class="wrap proc__grid">
+    <header class="proc__head">
+      <p class="label label--light rv"><span>(05)</span> Cómo trabajamos</p>
+      <h2 id="h-proc" class="rv">De tu primer mensaje al último rollo.</h2>
+      <p class="rv">Así trabajamos, sin sorpresas.</p>
+    </header>
+    <div class="proc__list" id="procList">
+      <svg class="proc__svg" viewBox="0 0 40 1000" preserveAspectRatio="none" aria-hidden="true">
+        <defs><linearGradient id="gProc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4F7EE"/><stop offset="1" stop-color="#EBCB62"/></linearGradient></defs>
+        <path class="proc__track" d="M20 0C36 80 4 160 20 250S36 420 20 500S4 670 20 750S36 920 20 1000" pathLength="1" vector-effect="non-scaling-stroke" fill="none"/>
+        <path class="proc__draw" id="procPath" d="M20 0C36 80 4 160 20 250S36 420 20 500S4 670 20 750S36 920 20 1000" pathLength="1" vector-effect="non-scaling-stroke" fill="none" stroke="url(#gProc)"/>
+      </svg>
+      <svg class="proc__ball" id="procBall" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#F4F7EE" stroke="#06210F"/><path d="M12 7l4 3-1.5 4.5h-5L8 10z" fill="#06210F"/><path d="M12 7V2M16 10l5-2M14.5 14.5l3 4.5M9.5 14.5l-3 4.5M8 10 3 8" stroke="#06210F" stroke-width="1.2" fill="none"/></svg>
+      <ol class="steps">
+        <li class="step"><i class="step__node" aria-hidden="true"></i><div class="step__c"><span class="step__n">01</span>
+          <svg class="step__i" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 12h32v20H22l-8 8v-8H8z"/><path d="M16 20h16M16 26h10"/></svg>
+          <h3>Platicamos tu proyecto</h3><p>Nos cuentas por WhatsApp o teléfono qué espacio quieres transformar y para qué lo usarás.</p></div></li>
+        <li class="step"><i class="step__node" aria-hidden="true"></i><div class="step__c"><span class="step__n">02</span>
+          <svg class="step__i" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 38V10M10 38h28"/><path d="M16 30l8-8 6 5 9-12"/><circle cx="39" cy="15" r="2"/></svg>
+          <h3>Definimos la solución</h3><p>Te orientamos sobre el pasto, la preparación y los productos que necesita tu espacio.</p></div></li>
+        <li class="step"><i class="step__node" aria-hidden="true"></i><div class="step__c"><span class="step__n">03</span>
+          <svg class="step__i" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 40V22M24 22c0-8-6-12-14-12 0 8 5 12 14 12zM24 28c0-6 5-10 14-10 0 7-5 10-14 10z"/><path d="M8 40h32"/></svg>
+          <h3>Producimos y preparamos</h3><p>Tu pasto sale de nuestra propia producción y el terreno se alista para recibirlo.</p></div></li>
+        <li class="step"><i class="step__node" aria-hidden="true"></i><div class="step__c"><span class="step__n">04</span>
+          <svg class="step__i" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="12" width="36" height="24" rx="2"/><path d="M24 12v24M6 24h36"/><circle cx="24" cy="24" r="5"/></svg>
+          <h3>Instalamos y entregamos</h3><p>Dejamos tu cancha o jardín terminado y listo para usarse.</p></div></li>
+        <li class="step"><i class="step__node" aria-hidden="true"></i><div class="step__c"><span class="step__n">05</span>
+          <svg class="step__i" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 6c8 8 12 14 12 20a12 12 0 0 1-24 0c0-6 4-12 12-20z"/><path d="M24 40V24M24 30l6-6"/></svg>
+          <h3>Nútrelo con nuestro fertilizante</h3><p>Fertilizantes orgánicos para que tu verde dure.</p></div></li>
+      </ol>
+      <p class="proc__cta rv"><a class="btn btn--gold btn--lg" href="#contacto" data-wa="Hola, quiero arrancar mi proyecto con ustedes.">Clic aquí y arrancamos con mi proyecto</a></p>
+    </div>
+  </div>
+</section>
+
+<div class="cut cut--b" aria-hidden="true"></div>
+
+<!-- ============ ESPACIOS (galería horizontal) ============ -->
+<section class="gal" id="espacios" aria-labelledby="h-esp">
+  <div class="gal__sticky" id="galSticky">
+    <div class="wrap gal__head">
+      <p class="label rv"><span>(06)</span> Dónde trabajamos</p>
+      <h2 id="h-esp" class="rv">Espacios donde vive nuestro verde.</h2>
+      <p class="gal__note rv">Imágenes ilustrativas de los espacios que atendemos.</p>
+    </div>
+    <div class="gal__view" id="galView">
+      <ul class="gal__track" id="galTrack">
+        <li class="gcard"><div class="gcard__img"><img src="assets/img/residencia-jardin.jpg" width="525" height="350" alt="Residencia con jardín de pasto verde" loading="lazy" decoding="async" style="object-position:72% 70%"></div><p class="gcard__t"><span>01</span> Residencias y jardines <i aria-hidden="true">↗</i></p></li>
+        <li class="gcard"><div class="gcard__img"><img src="assets/img/corporativo-plaza.jpg" width="525" height="350" alt="Corporativo con plaza y áreas verdes" loading="lazy" decoding="async"></div><p class="gcard__t"><span>02</span> Corporativos y plazas <i aria-hidden="true">↗</i></p></li>
+        <li class="gcard"><div class="gcard__img"><img src="assets/img/camellon-urbano.jpg" width="525" height="350" alt="Camellón urbano con paisajismo" loading="lazy" decoding="async"></div><p class="gcard__t"><span>03</span> Paisajismo urbano y camellones <i aria-hidden="true">↗</i></p></li>
+        <li class="gcard"><div class="gcard__img"><img src="assets/img/club-golf.jpg" width="525" height="350" alt="Club deportivo con pasto cuidado" loading="lazy" decoding="async"></div><p class="gcard__t"><span>04</span> Clubes deportivos <i aria-hidden="true">↗</i></p></li>
+        <li class="gcard"><div class="gcard__img"><img src="assets/img/cancha-amanecer.jpg" width="1344" height="756" alt="Cancha de fútbol de pasto natural" loading="lazy" decoding="async" style="object-position:30% 50%"></div><p class="gcard__t"><span>05</span> Canchas de fútbol <i aria-hidden="true">↗</i></p></li>
+        <li class="gcard gcard--cta"><div class="gcard__cta"><h3>¿Tu espacio es el siguiente?</h3><a class="btn btn--gold btn--lg" href="#contacto" data-wa="Hola, quiero ver mi espacio en verde. ¿Me pueden asesorar?">Quiero verlo en verde</a></div></li>
+      </ul>
+    </div>
+    <div class="gal__foot" aria-hidden="true"><div class="gal__bar"><i id="galBar"></i></div><span class="gal__count" id="galCount">01 / 05</span></div>
+  </div>
+</section>
+
+<!-- ============ POR QUÉ PASTOMEX (bento) ============ -->
+<section class="sec sec--crema why" id="por-que" aria-labelledby="h-why">
+  <div class="wrap">
+    <header class="sec__head">
+      <p class="label rv"><span>(07)</span> Por qué Pastomex</p>
+      <h2 id="h-why" class="rv">Seis razones para pisar firme.</h2>
+    </header>
+    <div class="bento">
+      <article class="bc bc--a bc--verde rv"><i class="bc__spot"></i>
+        <div class="bc__stripes" aria-hidden="true"></div>
+        <h3>Producimos lo que instalamos</h3><p>Pasto en rollo, fertilizantes orgánicos y tierra de campo salen de nuestra propia producción. Un solo equipo de principio a fin.</p></article>
+      <article class="bc bc--b bc--crema2 rv" style="--d:.08s"><i class="bc__spot"></i>
+        <svg class="ring" viewBox="0 0 120 120" aria-hidden="true"><circle class="ring__bg" cx="60" cy="60" r="52"/><circle class="ring__fg" cx="60" cy="60" r="52" pathLength="1"/></svg>
+        <div class="bc__num"><b data-count="30">30</b><span>años</span></div>
+        <h3>30 años</h3><p>Tres décadas de oficio en paisajismo y canchas.</p></article>
+      <article class="bc bc--c bc--noche rv" style="--d:.16s"><i class="bc__spot"></i>
+        <div class="radar" aria-hidden="true"><i class="radar__r"></i><i class="radar__r"></i><i class="radar__r"></i><i class="radar__core"></i><i class="radar__d" style="--x:18%;--y:30%;--t:0s"></i><i class="radar__d" style="--x:78%;--y:24%;--t:.6s"></i><i class="radar__d" style="--x:86%;--y:66%;--t:1.2s"></i><i class="radar__d" style="--x:24%;--y:76%;--t:1.8s"></i><i class="radar__d" style="--x:62%;--y:84%;--t:2.4s"></i></div>
+        <h3>Cobertura nacional</h3><p>Desde Tlajomulco de Zúñiga, Jalisco, llegamos a todo México.</p></article>
+      <article class="bc bc--d bc--crema2 rv" style="--d:.08s"><i class="bc__spot"></i>
+        <svg class="leaf" viewBox="0 0 60 60" fill="none" stroke="#1F8A3B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path pathLength="1" d="M10 50C10 24 26 10 50 10c0 24-14 40-40 40z"/><path pathLength="1" d="M10 50L38 22"/></svg>
+        <h3>Orgánico</h3><p>Nutrición natural para áreas verdes.</p></article>
+      <article class="bc bc--e bc--crema2 rv" style="--d:.16s"><i class="bc__spot"></i>
+        <div class="chat" aria-hidden="true"><span class="chat__b chat__b--l"><i></i><i></i><i></i></span><span class="chat__b chat__b--r"></span></div>
+        <h3>Trato directo</h3><p>WhatsApp, llamada o correo, de 9:00 a 18:00 h.</p></article>
+      <article class="bc bc--f bc--dorado rv" style="--d:.24s"><i class="bc__spot"></i>
+        <h3>Del jardín a la cancha</h3><p>Residencias, corporativos, plazas y canchas profesionales: la misma exigencia.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MEDIDOR ============ -->
+<section class="sec sec--verde meter dark grain" id="medidor" aria-labelledby="h-med">
+  <div class="wrap">
+    <header class="sec__head sec__head--light">
+      <p class="label label--light rv"><span>(08)</span> Mide tu proyecto</p>
+      <h2 id="h-med" class="rv">Dinos cuántos metros y platicamos.</h2>
+    </header>
+    <div class="meter__grid">
+      <div class="meter__ctl rv">
+        <fieldset class="pills"><legend>Tipo de proyecto</legend>
+          <button type="button" class="pill is-on" data-tipo="jardín residencial" aria-pressed="true">Jardín residencial</button>
+          <button type="button" class="pill" data-tipo="cancha de fútbol" aria-pressed="false">Cancha de fútbol</button>
+          <button type="button" class="pill" data-tipo="área corporativa o plaza" aria-pressed="false">Área corporativa o plaza</button>
+          <button type="button" class="pill" data-tipo="proyecto" aria-pressed="false">Otro</button>
+        </fieldset>
+        <div class="rng"><label for="largo">Largo <output id="largoV">15 m</output></label><input type="range" id="largo" min="1" max="120" value="15"></div>
+        <div class="rng"><label for="ancho">Ancho <output id="anchoV">12 m</output></label><input type="range" id="ancho" min="1" max="120" value="12"></div>
+        <div class="shortcuts"><span>Atajos:</span>
+          <button type="button" class="chip-btn" data-l="6" data-a="8">Jardín chico 6×8 m</button>
+          <button type="button" class="chip-btn" data-l="15" data-a="20">Jardín grande 15×20 m</button>
+          <button type="button" class="chip-btn" data-l="105" data-a="68" data-t="cancha de fútbol">Cancha de 11 (medida de referencia 105×68 m)</button>
+        </div>
+      </div>
+      <div class="meter__vis rv" style="--d:.12s">
+        <svg id="mSvg" viewBox="0 0 480 300" role="img" aria-label="Plano a escala de tu espacio">
+          <defs><pattern id="mStripe" width="40" height="40" patternUnits="userSpaceOnUse"><rect width="20" height="40" fill="#2a9a48"/><rect x="20" width="20" height="40" fill="#238a3e"/></pattern></defs>
+          <rect id="mRect" x="40" y="40" width="400" height="220" rx="6" fill="url(#mStripe)" stroke="#F4F7EE" stroke-width="2"/>
+          <line id="mLine" x1="240" y1="40" x2="240" y2="260" stroke="#F4F7EE" stroke-opacity=".5" stroke-width="1.5"/>
+          <circle id="mCirc" cx="240" cy="150" r="30" fill="none" stroke="#F4F7EE" stroke-opacity=".5" stroke-width="1.5"/>
+          <g id="mDimH"><line id="mHl" x1="40" y1="276" x2="440" y2="276" stroke="#EBCB62" stroke-width="2"/><text id="mHt" x="240" y="294" text-anchor="middle" fill="#EBCB62" font-family="JetBrains Mono, monospace" font-size="13">15 m</text></g>
+          <g id="mDimV"><line id="mVl" x1="24" y1="40" x2="24" y2="260" stroke="#EBCB62" stroke-width="2"/><text id="mVt" x="14" y="150" text-anchor="middle" fill="#EBCB62" font-family="JetBrains Mono, monospace" font-size="13" transform="rotate(-90 14 150)">12 m</text></g>
+        </svg>
+        <p class="meter__res"><span>=</span> <b id="mRes">180</b> <span>m²</span></p>
+        <a class="btn btn--gold btn--lg" id="mCta" href="#contacto" data-wa="">Quiero cotizar mis 180 m²</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="sec sec--crema faq" id="faq" aria-labelledby="h-faq">
+  <div class="wrap faq__grid">
+    <header class="faq__head">
+      <p class="label rv"><span>(09)</span> Preguntas frecuentes</p>
+      <h2 id="h-faq" class="rv">Dudas frecuentes</h2>
+      <p class="rv">Si algo no está aquí, con gusto te lo resolvemos.</p>
+      <a class="btn btn--green btn--lg rv" href="#contacto" data-wa="Hola, tengo una duda sobre sus servicios. ¿Me pueden ayudar?">Aún tengo una duda, ¿me ayudan?</a>
+    </header>
+    <div class="faq__list">
+      <details class="qa rv"><summary><span>¿Atienden fuera de Jalisco?</span><i aria-hidden="true"></i></summary><div class="ans"><div><p>Sí. Estamos en Tlajomulco de Zúñiga, Jalisco, y tenemos cobertura a nivel nacional.</p></div></div></details>
+      <details class="qa rv"><summary><span>¿Qué producen ustedes?</span><i aria-hidden="true"></i></summary><div class="ans"><div><p>Pasto en rollo, fertilizantes orgánicos y tierra de campo, además de productos y servicios complementarios para tu proyecto.</p></div></div></details>
+      <details class="qa rv"><summary><span>¿Construyen canchas de fútbol profesionales?</span><i aria-hidden="true"></i></summary><div class="ans"><div><p>Sí, es una de nuestras especialidades junto con el paisajismo.</p></div></div></details>
+      <details class="qa rv"><summary><span>¿Cómo pido una cotización?</span><i aria-hidden="true"></i></summary><div class="ans"><div><p>Escríbenos por WhatsApp, usa el medidor de esta página o llama al <a href="tel:+523338089021">333 80 89 021</a>. Cuéntanos el tipo de espacio, medidas aproximadas y ubicación.</p></div></div></details>
+      <details class="qa rv"><summary><span>¿En qué horario atienden?</span><i aria-hidden="true"></i></summary><div class="ans"><div><p>De 9:00 a 18:00 h.</p></div></div></details>
+      <details class="qa rv"><summary><span>¿Qué espacios atienden?</span><i aria-hidden="true"></i></summary><div class="ans"><div><p>Residencias, corporativos, plazas, camellones, espacios abiertos, clubes deportivos y canchas de fútbol.</p></div></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACTO ============ -->
+<section class="sec sec--noche contact dark grain" id="contacto" aria-labelledby="h-con">
+  <canvas class="contact__polen" id="polen2" aria-hidden="true"></canvas>
+  <canvas class="contact__grass" id="pasto2" aria-hidden="true"></canvas>
+  <div class="wrap contact__grid">
+    <div class="contact__info">
+      <p class="label label--light rv"><span>(10)</span> Contacto</p>
+      <h2 id="h-con" class="rv">Tu proyecto ya tiene verde. Platiquemos.</h2>
+      <p class="rv">Cuéntanos qué quieres construir y te respondemos por WhatsApp en horario de atención (9:00 a 18:00 h).</p>
+      <ul class="cinfo">
+        <li class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><span><small>WhatsApp y teléfono</small><a href="tel:+523338089021">333 80 89 021</a></span></li>
+        <li class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 7l9 6 9-6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span><small>Correo</small><a href="mailto:pastomex@hotmail.com">pastomex@hotmail.com</a></span></li>
+        <li class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span><small>Ubicación</small>Tlajomulco de Zúñiga, Jalisco · cobertura nacional</span></li>
+        <li class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span><small>Horario</small>9:00 a 18:00 h</span></li>
+      </ul>
+      <p class="contact__who rv">Atiende: Arq. Fernando Lares Padilla</p>
+    </div>
+    <div class="contact__card rv" style="--d:.12s">
+      <form id="form" novalidate>
+        <div class="fld"><input id="f-nombre" name="nombre" type="text" placeholder=" " autocomplete="name" required><label for="f-nombre">Nombre*</label><small class="err" id="e-nombre" role="alert"></small></div>
+        <div class="fld fld--sel"><select id="f-tipo" name="tipo"><option>Cancha de fútbol</option><option>Jardín residencial</option><option>Área corporativa, plaza o camellón</option><option>Pasto en rollo</option><option>Fertilizante orgánico</option><option>Tierra de campo</option><option>Otro</option></select><label for="f-tipo">Tipo de proyecto</label></div>
+        <div class="fld"><input id="f-ciudad" name="ciudad" type="text" placeholder=" " autocomplete="address-level2"><label for="f-ciudad">Ciudad o estado</label></div>
+        <div class="fld"><input id="f-medidas" name="medidas" type="text" placeholder=" "><label for="f-medidas">Medidas aproximadas (opcional)</label></div>
+        <div class="fld"><textarea id="f-msg" name="mensaje" rows="3" placeholder=" "></textarea><label for="f-msg">Mensaje</label></div>
+        <button class="btn btn--gold btn--lg btn--block" id="fBtn" type="submit"><span class="fBtn__t">Enviar mi proyecto por WhatsApp</span><svg class="fBtn__ok" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 13l4 4L19 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></svg></button>
+        <p class="form__msg" id="fMsg" role="status" aria-live="polite"></p>
+      </form>
+      <a class="btn btn--wa btn--lg btn--block" href="#contacto" data-wa="Hola, estoy listo para platicar mi proyecto.">Estoy listo, hablemos ahora</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="ftr dark" aria-label="Pie de página">
+  <div class="wrap">
+    <div class="ftr__top">
+      <div class="ftr__brand">
+        <img src="assets/logo.png" width="64" height="68" alt="Logotipo de Pastomex Reinsa" loading="lazy" decoding="async">
+        <p><strong>Pastomex Reinsa</strong> — Paisajismo, canchas de fútbol profesionales, pasto en rollo, fertilizantes orgánicos y tierra de campo.</p>
+      </div>
+      <nav class="ftr__col" aria-label="Pie: navegación"><h3>Navegación</h3>
+        <a href="#servicios">Servicios</a><a href="#productos">Productos</a><a href="#proceso">Proceso</a><a href="#espacios">Espacios</a><a href="#contacto">Contacto</a></nav>
+      <div class="ftr__col"><h3>Contacto</h3>
+        <a href="tel:+523338089021">333 80 89 021</a><a href="mailto:pastomex@hotmail.com">pastomex@hotmail.com</a><span>Tlajomulco de Zúñiga, Jalisco</span><span>9:00 a 18:00 h</span></div>
+      <button class="totop" id="toTop" type="button"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#F4F7EE"/><path d="M12 7l4 3-1.5 4.5h-5L8 10z" fill="#06210F"/></svg> Volver al inicio</button>
+    </div>
+    <p class="ftr__copy">© 2026 Pastomex Reinsa. Todos los derechos reservados.</p>
+  </div>
+  <div class="ftr__giant" aria-hidden="true">PASTOMEX</div>
+  <div class="ftr__grass" id="ftrGrass" aria-hidden="true"></div>
+</footer>
+
+<!-- ============ WHATSAPP FLOTANTE ============ -->
+<div class="fab" id="fab">
+  <span class="fab__bubble" id="fabBubble">¿Platicamos de tu proyecto?</span>
+  <a class="fab__btn" href="#contacto" data-wa="Hola, vi su página y quiero platicar sobre mi proyecto." aria-label="Escríbenos por WhatsApp">
+    <i class="fab__ring"></i><i class="fab__ring fab__ring--2"></i>
+    <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path fill="#fff" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.7 10.7 0 1 1 16 26.700zm5.9-8c-.3-.2-1.900-.9-2.200-1s-.5-.2-.7.200-.8 1-1 1.200-.4.200-.7.100a8.700 8.700 0 0 1-4.300-3.800c-.3-.6.300-.5.900-1.700.1-.2 0-.4 0-.5l-1-2.300c-.3-.6-.5-.5-.7-.5h-.6a1.200 1.200 0 0 0-.9.400 3.700 3.700 0 0 0-1.100 2.700 6.400 6.400 0 0 0 1.400 3.400c.2.200 2.500 3.900 6.100 5.400 2.300.9 3.200 1 4.300.8a3.600 3.600 0 0 0 2.400-1.700 3 3 0 0 0 .2-1.700c-.1-.1-.3-.2-.6-.4z"/></svg>
+  </a>
+</div>
+
+</body>
+</html>
